@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "sistema-hospedagem/1.0.0": {
+        "runtime": {
+          "sistema-hospedagem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sistema-hospedagem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

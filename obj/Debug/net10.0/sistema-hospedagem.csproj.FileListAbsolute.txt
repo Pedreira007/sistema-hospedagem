@@ -1,0 +1,14 @@
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\bin\Debug\net10.0\sistema-hospedagem.exe
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\bin\Debug\net10.0\sistema-hospedagem.deps.json
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\bin\Debug\net10.0\sistema-hospedagem.runtimeconfig.json
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\bin\Debug\net10.0\sistema-hospedagem.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\bin\Debug\net10.0\sistema-hospedagem.pdb
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.AssemblyInfoInputs.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.AssemblyInfo.cs
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.csproj.CoreCompileInputs.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\refint\sistema-hospedagem.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.pdb
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\sistema-hospedagem.genruntimeconfig.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-hospedagem\obj\Debug\net10.0\ref\sistema-hospedagem.dll
